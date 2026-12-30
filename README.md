@@ -1,5 +1,7 @@
 # Hi, I’m Che
 
+I’m a bit of an introvert. Saying hello comes a little more naturally to me when there’s a terminal involved.
+
 I have a soft spot for Linux, open source, clean code, and automation.
 Even this README has a [Makefile](https://github.com/pyrox777/pyrox777/blob/main/Makefile).
 
@@ -10,13 +12,13 @@ Even this README has a [Makefile](https://github.com/pyrox777/pyrox777/blob/main
 
 ## Open Source & Community
 
-I’m a bit of an introvert. Saying hello comes a little more naturally to me when there’s a terminal involved.
-
 Sometimes I send a patch. Sometimes I track down a bug and write up the steps to reproduce it.
+
+Most of the time, I’m just trying to exist. Preferably aboard a Starfleet vessel.
 
 🌈 I’m an LGBTQI+ ally.
 
-### Recent contributions
+### Latest contributions
 
 - 2026-12-30 · **Issue** · [\[arch-updater\]\[BUG\] Stuck on "Checking Pacman…" after an update when publish() exceeds the CPU budget](https://github.com/noctalia-dev/community-plugins/issues/2046) · `noctalia-dev/community-plugins#2046`
 - 2026-12-11 · **PR** · [Add support for Ubuntu 26.04 LTS to the server role](https://github.com/Checkmk/ansible-collection-checkmk.general/pull/1233) · `Checkmk/ansible-collection-checkmk.general#1233`
